@@ -1,0 +1,19 @@
+# Roblox Studio recovery and local lock files
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxl.autosave
+*.rbxlx.autosave
+AutoSaves/
+build/
+sourcemap.json
+
+# Blender backups and local caches
+*.blend[0-9]*
+*.blend@
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
